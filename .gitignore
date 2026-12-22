@@ -1,3 +1,6 @@
+private_data
+*$*
+
 # Logs
 logs
 *.log
