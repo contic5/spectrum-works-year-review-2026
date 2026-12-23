@@ -11,16 +11,43 @@
   <body>
   <main>
   <h1>Spectrum Works Year Review 2026</h1>
-  <h2>Zago Data</h2>
-  
-  <h2>FM Sample Pack Data</h2>
 
-  <div id="zago_results">
-  <canvas id="zago_results_canvas"></canvas>
-  </div>
-
-  <div id="sample_packs_results">
-  <canvas id="sample_packs_results_canvas"></canvas>
+  <div id="carouselStacked" class="carousel slide">
+    <div class="d-flex justify-content-between align-items-center">
+      <div>
+        <button class="btn-icon btn-sm" type="button" data-bs-target="#carouselStacked" data-bs-slide="prev">
+          <span class="carousel-icon-prev" aria-hidden="true"></span>
+          <span class="visually-hidden">Previous</span>
+        </button>
+        <button class="btn-icon btn-sm" type="button" data-bs-target="#carouselStacked" data-bs-slide="next">
+          <span class="carousel-icon-next" aria-hidden="true"></span>
+          <span class="visually-hidden">Next</span>
+        </button>
+      </div>
+    </div>
+    <div class="carousel-inner rounded-5">
+      <div class="carousel-item active">
+        <h1>Spectrum Works 2026 Year Review</h1>
+      </div>
+      <div class="carousel-item">
+        <h2>Zago Data</h2>
+        <div id="zago_results">
+        <canvas id="zago_results_canvas"></canvas>
+        </div>
+      </div>
+      <div class="carousel-item">
+        <h2>Zago Busiest Week</h2>
+      </div>
+      <div class="carousel-item">
+        <h2>FM Sample Pack Data</h2>
+        <div id="sample_packs_results">
+        <canvas id="sample_packs_results_canvas"></canvas>
+        </div>
+      </div>
+      <div class="carousel-item">
+        <h2>FM Sample Pack Busiest Day</h2>
+      </div>
+    </div>
   </div>
   </main>
   </body>

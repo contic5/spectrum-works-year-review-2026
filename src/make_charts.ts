@@ -17,16 +17,24 @@ export function make_chart(target_chart:Chart | null,target_canvas: HTMLCanvasEl
             max_val=Math.max(max_val,parseInt(value));
         }
     }
-    console.log(max_val);
 
     //Make the y endpoint 1.1 * the maximum value so the maximum value is shown on the graph.
-    max_val*=1.1;
-    max_val=Math.ceil(max_val/1000)*1000;
+    let end_point=0
+    const digits=Math.floor(Math.log10(max_val))-1;
+    const rounded_number=Math.max(Math.round(Math.pow(10,digits)),1);
+    console.log(rounded_number);
+
+    while(end_point<max_val)
+    {
+      end_point+=rounded_number;
+    }
+    end_point+=rounded_number;
+    console.log(end_point);
 
     target_chart=new Chart(
             target_canvas,
             {
-              type: 'bar',
+              type: 'line',
               data: data as any,
               options:
               {
@@ -34,7 +42,7 @@ export function make_chart(target_chart:Chart | null,target_canvas: HTMLCanvasEl
                 {
                   y: {
                     min: 0,
-                    max: max_val,
+                    max: end_point,
                     ticks: 
                     {
                       // Appends % symbol to the y-axis grid text

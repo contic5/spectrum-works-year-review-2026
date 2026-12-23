@@ -18,3 +18,9 @@ canvas
 {
     margin-bottom: 20px;
 }
+#carouselStacked
+{
+    border: black solid 2px;
+    background-color: rgb(161, 169, 214);
+    padding: 10px;
+}
